@@ -1,0 +1,16 @@
+{
+  "name": "rtl-subtitle-fixer",
+  "version": "1.0.0",
+  "description": "Fix Hebrew, Arabic, Persian and Urdu subtitles (SRT, WebVTT) whose punctuation shows on the wrong side. No dependencies; Node CLI and browser.",
+  "main": "src/rtl-subtitle-fixer.js",
+  "bin": { "rtl-subtitle-fixer": "bin/rtl-subtitle-fixer.js" },
+  "files": ["src", "bin", "README.md", "LICENSE"],
+  "scripts": { "test": "node test/test.js" },
+  "keywords": ["subtitles", "srt", "vtt", "webvtt", "rtl", "right-to-left", "bidi", "hebrew", "arabic", "persian", "urdu", "plex", "kodi", "jellyfin"],
+  "homepage": "https://tarjoom.com/rtl-subtitle-fixer/",
+  "repository": { "type": "git", "url": "git+https://github.com/tarjoomapp/rtl-subtitle-fixer.git" },
+  "bugs": { "url": "https://github.com/tarjoomapp/rtl-subtitle-fixer/issues" },
+  "author": "Tarjoom (https://tarjoom.com)",
+  "license": "MIT",
+  "engines": { "node": ">=18" }
+}
